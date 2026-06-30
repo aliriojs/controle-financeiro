@@ -1,0 +1,31 @@
+.transaction-list {
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.transaction-list__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.transaction-list__items {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.transaction-list__items::-webkit-scrollbar {
+  width: 6px;
+}
+
+.transaction-list__items::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.transaction-list__items::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 3px;
+}

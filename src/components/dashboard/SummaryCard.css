@@ -1,0 +1,74 @@
+.summary-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.summary-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.summary-card__label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.summary-card__value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.summary-card__value--receita {
+  color: var(--color-receita);
+}
+
+.summary-card__value--despesa {
+  color: var(--color-despesa);
+}
+
+.summary-card__value--positivo {
+  color: var(--color-receita);
+}
+
+.summary-card__value--negativo {
+  color: var(--color-despesa);
+}
+
+.summary-card__value--neutro {
+  color: var(--color-saldo);
+}
+
+.summary-card__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.25rem;
+}
+
+.summary-card__icon--receita {
+  background-color: var(--color-receita-bg);
+  color: var(--color-receita);
+}
+
+.summary-card__icon--despesa {
+  background-color: var(--color-despesa-bg);
+  color: var(--color-despesa);
+}
+
+.summary-card__icon--saldo {
+  background-color: var(--color-saldo-bg);
+  color: var(--color-saldo);
+}

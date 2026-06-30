@@ -1,0 +1,24 @@
+.layout__main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.layout__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .layout__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .layout__main {
+    padding: 1rem;
+  }
+}
